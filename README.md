@@ -1,99 +1,94 @@
 # PTCPAY
 
-## Parent Teacher Council Payment Management System
+<div align="center">
 
-PTCPAY is a desktop-based Parent Teacher Council (PTC) Payment Management System developed for Palawan State University – Occidental Cluster 3. The system aims to improve the efficiency, accuracy, security, and organization of PTC payment recording, tracking, verification, and reporting through a centralized offline desktop application.
+# 💳 PTCPAY
 
-This project was developed as a Capstone Project in partial fulfillment of the requirements for the degree of Bachelor of Science in Information Technology.
+### Parent Teacher Council Payment Management System
+
+A Desktop-Based Parent Teacher Council Payment Management System for Palawan State University – Occidental Cluster 3
+
+![Flutter](https://img.shields.io/badge/Flutter-3.x-blue?logo=flutter)
+![SQLite](https://img.shields.io/badge/SQLite-Database-blue)
+![Platform](https://img.shields.io/badge/Platform-Windows-green)
+![Version](https://img.shields.io/badge/Version-1.0.0-orange)
+![Status](https://img.shields.io/badge/Status-Development-yellow)
+
+</div>
 
 ---
 
-## Project Information
+## 📖 Overview
 
-### Project Title
+PTCPAY is a desktop-based payment management system developed for the Parent Teacher Council (PTC) of Palawan State University – Occidental Cluster 3.
 
-**PTCPAY: A Desktop-Based Parent Teacher Council Payment Management System for Palawan State University – Occidental Cluster 3**
+The system digitizes the recording, verification, monitoring, and reporting of PTC fee payments while maintaining a fully offline environment using SQLite.
 
-### Institution
+### 🎯 Objectives
 
-Palawan State University
+* Improve payment recording efficiency
+* Reduce manual record-keeping errors
+* Generate reports automatically
+* Verify payment status instantly
+* Manage PTC fee collections securely
+* Provide reliable backup and restoration tools
 
-### Cluster Coverage
+---
+
+## 🏫 Covered Campuses
 
 * Quezon Campus
 * Narra Campus
 * Rizal Campus
 
-### Academic Program
-
-Bachelor of Science in Information Technology (BSIT)
-
-### Academic Year
-
-2025 – 2026
-
 ---
 
-## Project Overview
+## ✨ Features
 
-The current process of recording and managing Parent Teacher Council payments relies heavily on manual record-keeping and physical receipts. This often results in:
-
-* Lost or damaged records
-* Duplicate entries
-* Time-consuming payment verification
-* Delayed report generation
-* Difficulty tracking student payment status
-
-PTCPAY provides a desktop-based solution that digitizes the payment management process while maintaining offline functionality.
-
----
-
-## Key Features
-
-### Authentication & User Management
+### 🔐 Authentication & User Management
 
 * User Login
 * Logout
 * Password Management
 * Role-Based Access Control
-* User Management
+* User Administration
 
-### Student Management
+### 👨‍🎓 Student Management
 
 * Add Student
 * Edit Student
 * Search Student
-* Student Profile Management
 * Student Status Monitoring
+* Student Database Management
 
-### PTC Fee Management
+### 💰 PTC Fee Management
 
-* Academic Year Configuration
-* PTC Fee Setup
-* Active Fee Management
+* Academic Year Setup
+* Fee Configuration
+* Active Fee Selection
 * Fee History
 
-### Payment Management
+### 🧾 Payment Management
 
 * Record Payments
-* Transaction History
 * Automatic Receipt Number Generation
+* Transaction History
 * Duplicate Payment Prevention
 
-### Payment Verification
+### ✅ Payment Verification
 
 * Verify Student Payment Status
 * Payment History Lookup
-* Active Academic Year Verification
+* Active Academic Year Validation
 
-### Receipt Printing
+### 🖨️ Receipt Printing
 
 * PDF Receipt Generation
 * Print Preview
 * Direct Printing
 * Receipt Reprinting
 
-### Reports & Analytics
+### 📊 Reports & Analytics
 
 * Paid Students Report
 * Unpaid Students Report
@@ -103,185 +98,201 @@ PTCPAY provides a desktop-based solution that digitizes the payment management p
 * PDF Export
 * Report Printing
 
-### Backup & Restore
+### 💾 Backup & Restore
 
 * Database Backup
 * Database Restore
 * Backup History
 * Database Statistics
 
-### System Administration
+### ⚙️ System Settings
 
-* Application Settings
-* Receipt Settings
+* Receipt Configuration
 * Security Settings
-* System Logs
-* User Activity Monitoring
+* System Information
+* Activity Logs
 
 ---
 
-## Technology Stack
+## 🛠️ Technology Stack
 
-### Frontend
-
-* Flutter Desktop
-
-### Database
-
-* SQLite
-
-### State Management
-
-* Provider
-
-### PDF Generation
-
-* pdf package
-
-### Printing
-
-* printing package
-
-### Development Language
-
-* Dart
+| Technology       | Description          |
+| ---------------- | -------------------- |
+| Flutter Desktop  | Frontend Framework   |
+| SQLite           | Embedded Database    |
+| Provider         | State Management     |
+| Dart             | Programming Language |
+| PDF Package      | PDF Generation       |
+| Printing Package | Receipt Printing     |
 
 ---
 
-## System Architecture
+## 🏗️ System Architecture
 
 ```text
-Flutter Desktop Application
-            │
-            ▼
-      SQLite Database
-            │
-            ▼
-    Payment Management
-            │
-            ▼
- Reports & Receipt System
+┌─────────────────────┐
+│     Flutter App     │
+└──────────┬──────────┘
+           │
+           ▼
+┌─────────────────────┐
+│       SQLite        │
+│     ptcpay.db       │
+└──────────┬──────────┘
+           │
+           ▼
+┌─────────────────────┐
+│ Business Modules    │
+├─────────────────────┤
+│ Authentication      │
+│ Students            │
+│ PTC Fees            │
+│ Payments            │
+│ Verification        │
+│ Receipts            │
+│ Reports             │
+│ Backup & Restore    │
+└─────────────────────┘
 ```
 
 ---
 
-## User Roles
+## 👥 User Roles
 
 ### Campus Administrator
 
-Responsibilities:
-
+* Full System Access
 * Manage Students
 * Manage Users
-* Configure PTC Fees
-* Record Payments
+* Manage Payments
 * Generate Reports
 * Backup & Restore Database
-* Manage System Settings
+* Configure System Settings
 
 ### PTC Officer / Cashier
-
-Responsibilities:
 
 * Record Payments
 * Verify Payments
 * Print Receipts
 * View Reports
 
-Restrictions:
+---
 
-* Cannot manage users
-* Cannot access system settings
-* Cannot restore database
+## 🗄️ Database Tables
+
+```sql
+users
+students
+fees
+payments
+settings
+system_logs
+```
 
 ---
 
-## Database Tables
+## 📂 Project Structure
 
-### users
-
-Stores system user accounts.
-
-### students
-
-Stores student records.
-
-### fees
-
-Stores PTC fee configurations.
-
-### payments
-
-Stores payment transactions.
-
-### settings
-
-Stores application configurations.
-
-### system_logs
-
-Stores audit and activity logs.
+```text
+lib/
+│
+├── core/
+│   ├── database/
+│   ├── constants/
+│   ├── theme/
+│   └── services/
+│
+├── models/
+│
+├── providers/
+│
+├── repositories/
+│
+├── screens/
+│   ├── login/
+│   ├── dashboard/
+│   ├── students/
+│   ├── fees/
+│   ├── payments/
+│   ├── verification/
+│   ├── reports/
+│   └── settings/
+│
+├── widgets/
+│
+└── main.dart
+```
 
 ---
 
-## Installation
+## 🚀 Installation
 
 ### Requirements
 
-* Windows 10 or later
-* 4GB RAM or higher
-* 500MB Available Storage
+* Windows 10/11
+* Flutter 3.x
+* Visual Studio 2022
 
-### Install
+### Clone Repository
 
-1. Download PTCPAY Installer
-2. Run PTCPAY_Setup.exe
-3. Follow installation wizard
-4. Launch PTCPAY
+```bash
+git clone https://github.com/your-username/ptcpay.git
 
-No additional software installation is required.
+cd ptcpay
+```
 
-No database setup is required.
+### Install Dependencies
 
-No internet connection is required.
+```bash
+flutter pub get
+```
+
+### Run Application
+
+```bash
+flutter run -d windows
+```
+
+### Build Release
+
+```bash
+flutter build windows
+```
 
 ---
 
-## Default Login
-
-Username:
+## 🔑 Default Login
 
 ```text
-admin
+Username: admin
+Password: admin123
 ```
 
-Password:
-
-```text
-admin123
-```
-
-> Change the default password immediately after first login.
+> Change the default password immediately after installation.
 
 ---
 
-## Backup Location
+## 📦 Data Storage
+
+### Database
+
+```text
+AppData/Local/PTCPAY/ptcpay.db
+```
+
+### Backups
 
 ```text
 Documents/PTCPAY/Backups/
 ```
 
----
-
-## Receipt Location
+### Receipts
 
 ```text
 Documents/PTCPAY/Receipts/
 ```
 
----
-
-## Report Location
+### Reports
 
 ```text
 Documents/PTCPAY/Reports/
@@ -289,7 +300,7 @@ Documents/PTCPAY/Reports/
 
 ---
 
-## Development Roadmap
+## 📋 Development Roadmap
 
 ### Phase 1
 
@@ -329,31 +340,31 @@ Documents/PTCPAY/Reports/
 
 ### Phase 10
 
-* Final Capstone Polish & Defense Preparation
+* Final Capstone Polish
 
 ---
 
-## Future Enhancements
+## 🔮 Future Enhancements
 
 ### Version 2.0
 
 * Multi-Campus Synchronization
-* LAN-Based Client Server Setup
+* Super Administrator
+* LAN-Based Client Server
 * QR Code Verification
-* Excel Import/Export
-* Audit Trail Improvements
+* Excel Import & Export
 
 ### Version 3.0
 
 * Cloud Synchronization
-* Mobile Companion Application
+* Mobile Application
 * Student Portal
 * SMS Notifications
 * Email Notifications
 
 ---
 
-## Developers
+## 👨‍💻 Developers
 
 ### Group 3
 
@@ -365,18 +376,30 @@ Documents/PTCPAY/Reports/
 
 ---
 
-## License
+## 🎓 Academic Information
 
-This project was developed for academic and educational purposes as a Capstone Project of Palawan State University.
+**Palawan State University**
 
-All rights reserved © 2026.
+Bachelor of Science in Information Technology
+
+Capstone Project
+
+Academic Year 2025-2026
 
 ---
 
-## Version
+## 📜 License
 
-```text
-PTCPAY v1.0.0
-```
+This project was developed for academic and educational purposes as part of the BSIT Capstone Project requirements.
 
-Desktop-Based Parent Teacher Council Payment Management System for Palawan State University – Occidental Cluster 3.
+---
+
+<div align="center">
+
+### PTCPAY v1.0.0
+
+Parent Teacher Council Payment Management System
+
+Made with ❤️ by Group 3
+
+</div>
